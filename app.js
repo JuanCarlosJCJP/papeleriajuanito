@@ -8,23 +8,23 @@ import dotenv from "dotenv";
 const app = express(); //creando un servidor local
 
 app.get("/endpoint1", (req, res)=>{
-    res.send("este es el enpoint1")
+    res.send("Este es el enpoint1")
 })
 
 app.get("/endpoint2", (req, res)=>{
-    res.send("este es el enpoint2")
+    res.send("Este es el enpoint2")
 })
 
 app.get("/endpoint3", (req, res)=>{
-    res.send("este es el enpoint3")
+    res.send("Este es el enpoint3")
 })
 
 app.get("/endpoint4", (req, res)=>{
-    res.send("este es el enpoint4")
+    res.send("Este es el enpoint4")
 })  
 
 app.get("/endpoint5", (req, res)=>{
-    res.send("este es el enpoint5")
+    res.send("Este es el enpoint5")
 })  
 
 app.listen(3000, () => {
